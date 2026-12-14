@@ -1,0 +1,495 @@
+[
+  {
+    "rows": [
+      "#########",
+      "# .  # .#",
+      "#   $  .#",
+      "# @     #",
+      "#  $$#  #",
+      "# #     #",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 7,
+    "boxes": 3,
+    "min_pushes": 13,
+    "min_moves": 29,
+    "solution": "URRRRDRULDDDLLUUDDLUUURULRDRR",
+    "floor": 32,
+    "walls": 3,
+    "push_states": 2616,
+    "move_states": 57854,
+    "spec": [
+      9,
+      7,
+      3,
+      7,
+      3
+    ],
+    "id": 0,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "########",
+      "#.$    #",
+      "#      #",
+      "# #  $ #",
+      "#$#    #",
+      "#.#@####",
+      "#.    ##",
+      "########"
+    ],
+    "cols": 8,
+    "lines": 8,
+    "boxes": 3,
+    "min_pushes": 13,
+    "min_moves": 39,
+    "solution": "UUULLDDDUUUURDRRDDRURULLLLULDRRRULLDLDD",
+    "floor": 29,
+    "walls": 4,
+    "push_states": 520,
+    "move_states": 12492,
+    "spec": [
+      8,
+      8,
+      3,
+      7,
+      3
+    ],
+    "id": 1,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "#########",
+      "#.  $.  #",
+      "# #     #",
+      "# ## $###",
+      "#  # $  #",
+      "#  ##@  #",
+      "#.     ##",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 8,
+    "boxes": 3,
+    "min_pushes": 15,
+    "min_moves": 49,
+    "solution": "DLLLUULUUURRDRRULLLRRDDDRLUURDDDRRULDDLLLLRRRUUUU",
+    "floor": 33,
+    "walls": 5,
+    "push_states": 737,
+    "move_states": 10791,
+    "spec": [
+      9,
+      8,
+      3,
+      7,
+      3
+    ],
+    "id": 2,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "#########",
+      "#   ##  #",
+      "#.#$$   #",
+      "# #.  #@#",
+      "# ##  $.#",
+      "# .$    #",
+      "#    ####",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 8,
+    "boxes": 4,
+    "min_pushes": 16,
+    "min_moves": 48,
+    "solution": "DLDLLLDLLUUUUURRDRRRURDDULLDDLDLLRRURRDLLLDLLUUU",
+    "floor": 32,
+    "walls": 6,
+    "push_states": 1140,
+    "move_states": 25456,
+    "spec": [
+      9,
+      8,
+      4,
+      8,
+      4
+    ],
+    "id": 3,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "#########",
+      "##..    #",
+      "## #    #",
+      "#  #   ##",
+      "#  ### .#",
+      "### $ $$#",
+      "#@      #",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 8,
+    "boxes": 3,
+    "min_pushes": 18,
+    "min_moves": 44,
+    "solution": "RRURDRRUUUURULLLLRRRDDDDDLLURDRUDRULUUURULLL",
+    "floor": 32,
+    "walls": 6,
+    "push_states": 338,
+    "move_states": 4689,
+    "spec": [
+      9,
+      8,
+      3,
+      7,
+      3
+    ],
+    "id": 4,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "########",
+      "#. #   #",
+      "#   $ ##",
+      "#$ $ . #",
+      "#   $ ##",
+      "#     @#",
+      "#..    #",
+      "########"
+    ],
+    "cols": 8,
+    "lines": 8,
+    "boxes": 4,
+    "min_pushes": 13,
+    "min_moves": 28,
+    "solution": "LUUUULDLDRDLRRDLLLULDUUURDDD",
+    "floor": 33,
+    "walls": 3,
+    "push_states": 11451,
+    "move_states": 259112,
+    "spec": [
+      8,
+      8,
+      3,
+      7,
+      4
+    ],
+    "id": 5,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "#########",
+      "#  $  ..#",
+      "# $  #  #",
+      "#     .##",
+      "#  $   ##",
+      "#   @   #",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 7,
+    "boxes": 3,
+    "min_pushes": 13,
+    "min_moves": 29,
+    "solution": "LULULURURRRRLLLLDRLDRRRLULURR",
+    "floor": 32,
+    "walls": 3,
+    "push_states": 1728,
+    "move_states": 46814,
+    "spec": [
+      9,
+      7,
+      3,
+      7,
+      3
+    ],
+    "id": 6,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "########",
+      "# .@   #",
+      "#$ .# ##",
+      "#  #  ##",
+      "#   $  #",
+      "#. $ # #",
+      "##   # #",
+      "########"
+    ],
+    "cols": 8,
+    "lines": 8,
+    "boxes": 3,
+    "min_pushes": 13,
+    "min_moves": 34,
+    "solution": "LLDDDRDDRRULDLUUUURURRDDDLLDLUULUR",
+    "floor": 29,
+    "walls": 7,
+    "push_states": 481,
+    "move_states": 9316,
+    "spec": [
+      8,
+      8,
+      3,
+      7,
+      3
+    ],
+    "id": 7,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "#########",
+      "#.      #",
+      "#  ## . #",
+      "#  ##   #",
+      "#  #  @##",
+      "#   $$$.#",
+      "# $  .###",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 8,
+    "boxes": 4,
+    "min_pushes": 15,
+    "min_moves": 47,
+    "solution": "UUULLLLDDDDRDRRULURDRUULUULLLLDDDDDRRRULLDLUUUU",
+    "floor": 34,
+    "walls": 4,
+    "push_states": 2110,
+    "move_states": 30589,
+    "spec": [
+      9,
+      8,
+      4,
+      8,
+      4
+    ],
+    "id": 8,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "########",
+      "#  .   #",
+      "#. $.# #",
+      "#  $## #",
+      "# @    #",
+      "#   $$ #",
+      "# .    #",
+      "########"
+    ],
+    "cols": 8,
+    "lines": 8,
+    "boxes": 4,
+    "min_pushes": 13,
+    "min_moves": 29,
+    "solution": "RRRDLLLDLUUURURDDRRRDDLLLUUUU",
+    "floor": 33,
+    "walls": 3,
+    "push_states": 21263,
+    "move_states": 249308,
+    "spec": [
+      8,
+      8,
+      3,
+      7,
+      4
+    ],
+    "id": 9,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "########",
+      "#     @#",
+      "# $ ##.#",
+      "#   #  #",
+      "# $  . #",
+      "#   $ .#",
+      "# .  $ #",
+      "########"
+    ],
+    "cols": 8,
+    "lines": 8,
+    "boxes": 4,
+    "min_pushes": 16,
+    "min_moves": 37,
+    "solution": "LLLLDLDDRRRRDRUUDDDLLLUUUULDLDRRRLDRR",
+    "floor": 33,
+    "walls": 4,
+    "push_states": 9910,
+    "move_states": 268907,
+    "spec": [
+      8,
+      8,
+      3,
+      7,
+      4
+    ],
+    "id": 10,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "#########",
+      "# $   @.#",
+      "# $##   #",
+      "#    $ ##",
+      "### .   #",
+      "#  . # ##",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 7,
+    "boxes": 3,
+    "min_pushes": 15,
+    "min_moves": 36,
+    "solution": "LDDRDLLULLLUURDLDRRRLDULUURRRRLDDRDL",
+    "floor": 28,
+    "walls": 5,
+    "push_states": 873,
+    "move_states": 15839,
+    "spec": [
+      9,
+      7,
+      3,
+      7,
+      3
+    ],
+    "id": 11,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "########",
+      "#.   $ #",
+      "#    $ #",
+      "##$  # #",
+      "# .#   #",
+      "#      #",
+      "#. #@  #",
+      "########"
+    ],
+    "cols": 8,
+    "lines": 8,
+    "boxes": 3,
+    "min_pushes": 13,
+    "min_moves": 33,
+    "solution": "UURRUULRULLLRDDDRDLLLULDURURUULDD",
+    "floor": 32,
+    "walls": 5,
+    "push_states": 1251,
+    "move_states": 28198,
+    "spec": [
+      8,
+      8,
+      3,
+      7,
+      3
+    ],
+    "id": 12,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "########",
+      "#@    .#",
+      "# $  . #",
+      "#     .#",
+      "# $$ ###",
+      "# $   ##",
+      "## #.###",
+      "########"
+    ],
+    "cols": 8,
+    "lines": 8,
+    "boxes": 4,
+    "min_pushes": 17,
+    "min_moves": 32,
+    "solution": "DRLDDDRRURDLLUURRRLLLURRLLLURRRR",
+    "floor": 29,
+    "walls": 6,
+    "push_states": 6674,
+    "move_states": 152134,
+    "spec": [
+      8,
+      8,
+      3,
+      7,
+      4
+    ],
+    "id": 13,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "########",
+      "#..   ##",
+      "###@   #",
+      "# $  $ #",
+      "#  #. ##",
+      "# $   ##",
+      "#      #",
+      "########"
+    ],
+    "cols": 8,
+    "lines": 8,
+    "boxes": 3,
+    "min_pushes": 15,
+    "min_moves": 49,
+    "solution": "RDDRURULLDDDLDLLURRDRUUUURULLLRRDDDDLLULURRURDUUL",
+    "floor": 30,
+    "walls": 6,
+    "push_states": 2034,
+    "move_states": 52688,
+    "spec": [
+      8,
+      8,
+      3,
+      7,
+      3
+    ],
+    "id": 14,
+    "seed": 51
+  },
+  {
+    "rows": [
+      "#########",
+      "##@  $ .#",
+      "##$##  .#",
+      "#    .  #",
+      "# $# #  #",
+      "# $  # ##",
+      "# .  #  #",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 8,
+    "boxes": 4,
+    "min_pushes": 16,
+    "min_moves": 48,
+    "solution": "RRRRLDDLLLLDDRULURRRRRDRULUULLLLDDDDRDRUUDLLUURR",
+    "floor": 33,
+    "walls": 7,
+    "push_states": 6622,
+    "move_states": 87830,
+    "spec": [
+      9,
+      8,
+      4,
+      8,
+      4
+    ],
+    "id": 15,
+    "seed": 51
+  }
+]

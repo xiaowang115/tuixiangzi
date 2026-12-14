@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "name": "初识木匣",
+    "solution": "LLULURRR",
+    "optimalMoves": 8,
+    "optimalPushes": 4,
+    "par2": 12
+  },
+  {
+    "id": 2,
+    "name": "双箱入室",
+    "solution": "ULDUURRRDDLDR",
+    "optimalMoves": 13,
+    "optimalPushes": 4,
+    "par2": 19
+  },
+  {
+    "id": 3,
+    "name": "廊下晨风",
+    "solution": "DRDLLLRUULD",
+    "optimalMoves": 11,
+    "optimalPushes": 5,
+    "par2": 16
+  },
+  {
+    "id": 4,
+    "name": "转角相逢",
+    "solution": "LDLDRULLURRR",
+    "optimalMoves": 12,
+    "optimalPushes": 5,
+    "par2": 17
+  },
+  {
+    "id": 5,
+    "name": "并肩归位",
+    "solution": "UULLRDLLRUULD",
+    "optimalMoves": 13,
+    "optimalPushes": 5,
+    "par2": 19
+  },
+  {
+    "id": 6,
+    "name": "小院清欢",
+    "solution": "URURDRDRULLLDR",
+    "optimalMoves": 14,
+    "optimalPushes": 4,
+    "par2": 20
+  },
+  {
+    "id": 7,
+    "name": "檐下微光",
+    "solution": "LLDLLURDDDLUU",
+    "optimalMoves": 13,
+    "optimalPushes": 5,
+    "par2": 19
+  },
+  {
+    "id": 8,
+    "name": "满载而归",
+    "solution": "UUURRDLRRDDLURULULLDRR",
+    "optimalMoves": 22,
+    "optimalPushes": 6,
+    "par2": 31
+  },
+  {
+    "id": 9,
+    "name": "三友相聚",
+    "solution": "DDLUUURULDDLLDLUDDR",
+    "optimalMoves": 19,
+    "optimalPushes": 9,
+    "par2": 27
+  },
+  {
+    "id": 10,
+    "name": "屋脊之下",
+    "solution": "LDLLURRURDLLLULDDDUUULDDD",
+    "optimalMoves": 25,
+    "optimalPushes": 9,
+    "par2": 35
+  },
+  {
+    "id": 11,
+    "name": "厅堂错落",
+    "solution": "RDDRUDRUULRDDRDRUUU",
+    "optimalMoves": 19,
+    "optimalPushes": 10,
+    "par2": 27
+  },
+  {
+    "id": 12,
+    "name": "半掩柴扉",
+    "solution": "LULULURRLDDRRURDDLLLLUU",
+    "optimalMoves": 23,
+    "optimalPushes": 9,
+    "par2": 33
+  },
+  {
+    "id": 13,
+    "name": "错落有致",
+    "solution": "LULLUURRDDDRDLLLUULULDD",
+    "optimalMoves": 23,
+    "optimalPushes": 11,
+    "par2": 33
+  },
+  {
+    "id": 14,
+    "name": "回环往复",
+    "solution": "RDDDLLURUDRDRRRDLULUULULRR",
+    "optimalMoves": 26,
+    "optimalPushes": 8,
+    "par2": 37
+  },
+  {
+    "id": 15,
+    "name": "庭院深深",
+    "solution": "LUULUURRRDDDULLDDRRUUUURRDLULDDDULLULURRRR",
+    "optimalMoves": 42,
+    "optimalPushes": 11,
+    "par2": 59
+  },
+  {
+    "id": 16,
+    "name": "窄巷寻踪",
+    "solution": "RRUUULLLLDRLDDRRLUURULRRRDLLLULDD",
+    "optimalMoves": 33,
+    "optimalPushes": 13,
+    "par2": 47
+  },
+  {
+    "id": 17,
+    "name": "四方来客",
+    "solution": "LUUUULDLDRDLRRDLLLULDUUURDDD",
+    "optimalMoves": 28,
+    "optimalPushes": 13,
+    "par2": 40
+  },
+  {
+    "id": 18,
+    "name": "石阶错落",
+    "solution": "ULUULLULDDRRRDRRUULLLRRURULLLLDDD",
+    "optimalMoves": 33,
+    "optimalPushes": 14,
+    "par2": 47
+  },
+  {
+    "id": 19,
+    "name": "幽谷回廊",
+    "solution": "RUUULLLLLRRDRDRURDUULLLLULLDD",
+    "optimalMoves": 29,
+    "optimalPushes": 14,
+    "par2": 41
+  },
+  {
+    "id": 20,
+    "name": "满仓待发",
+    "solution": "DRLDDDRRURDLLUURRRLLLURRLLLURRRR",
+    "optimalMoves": 32,
+    "optimalPushes": 17,
+    "par2": 45
+  },
+  {
+    "id": 21,
+    "name": "峰回路转",
+    "solution": "RRURULLRRDDDDRUUUDDDRRULLLDLUUURULRRR",
+    "optimalMoves": 37,
+    "optimalPushes": 15,
+    "par2": 52
+  },
+  {
+    "id": 22,
+    "name": "迷径寻光",
+    "solution": "DLLLUULUUURRDRRULLLRRDDDRLUURDDDRRULDDLLLLRRRUUUU",
+    "optimalMoves": 49,
+    "optimalPushes": 15,
+    "par2": 69
+  },
+  {
+    "id": 23,
+    "name": "层楼叠影",
+    "solution": "DLDLLLDLLUUUUURRDRRRURDDULLDDLDLLRRURRDLLLDLLUUU",
+    "optimalMoves": 48,
+    "optimalPushes": 16,
+    "par2": 68
+  },
+  {
+    "id": 24,
+    "name": "万籁归仓",
+    "solution": "LLLLLDDRDRUDRRULUDLDLUUUULURRRLLDDRRDLDLUUULUR",
+    "optimalMoves": 46,
+    "optimalPushes": 19,
+    "par2": 65
+  },
+  {
+    "id": 25,
+    "name": "长夜将明",
+    "solution": "RDDDRRRRRULDLLLLUUUUURRRDDRDULUURDDUULLLLDDDDDRRRUUUURULLLRRDDDDDLLLUUUUURULRDRRDDDDDRRULDLLLLUUUUURRRRDDDDUUUULLLLDDDDDRRRUUUURULLLULDDDD",
+    "optimalMoves": 138,
+    "optimalPushes": 28,
+    "par2": 194,
+    "source": "boxoban-hard",
+    "boxobanIndex": 946,
+    "baseline": true
+  },
+  {
+    "id": 26,
+    "name": "雾锁重楼",
+    "solution": "LLLLUUUUDDDRDRRRRRUUUUULULLLDRRURURRDLLLRRDDDDDDLLURDRUUUUUULURLDLDLLURDRRURDLLLURRDRDD",
+    "optimalMoves": 87,
+    "optimalPushes": 29,
+    "par2": 122,
+    "source": "boxoban-hard",
+    "boxobanIndex": 634,
+    "baseline": true
+  },
+  {
+    "id": 27,
+    "name": "峰峦叠嶂",
+    "solution": "LLUURDURRDLULLDDLLRRUURRDDLRUULLDDLLDLUUURDLDRRRUURRDLRDLLLLULDDURRRRUULDRDLLLDLDDUURUULD",
+    "optimalMoves": 89,
+    "optimalPushes": 29,
+    "par2": 125,
+    "source": "boxoban-hard",
+    "boxobanIndex": 763,
+    "baseline": true
+  },
+  {
+    "id": 28,
+    "name": "曲水流觞",
+    "solution": "UUURURRRRRDDDDDLUURUUULLDRURDDDLUDDDRDDLUUUURDDUUUUULLLLLDLLURRRRDRRURDDDLURULDDDDRUULDDDDRU",
+    "optimalMoves": 92,
+    "optimalPushes": 29,
+    "par2": 129,
+    "source": "boxoban-hard",
+    "boxobanIndex": 1085,
+    "baseline": true
+  },
+  {
+    "id": 29,
+    "name": "柳暗花明",
+    "solution": "LLRDDLULUDRRULDLLUUURRDDRDLUUULLDDRLLLLUURDLDRRRUURRDLRDLLLLULDRRRRRRDDLURULLLLRDRURRDDLURULDLU",
+    "optimalMoves": 95,
+    "optimalPushes": 29,
+    "par2": 133,
+    "source": "boxoban-hard",
+    "boxobanIndex": 1043,
+    "baseline": true
+  },
+  {
+    "id": 30,
+    "name": "千钧一发",
+    "solution": "ULLDLLLRRURRRDLDDRDLLLLLRRRRUUUULLDLLDLDDUURUULDDURRRURRDLLLLDLURRRRRDDDLLLLLUDRRRRRUUULLDRURDDRDLLLLL",
+    "optimalMoves": 102,
+    "optimalPushes": 29,
+    "par2": 143,
+    "source": "boxoban-hard",
+    "boxobanIndex": 417,
+    "baseline": true
+  },
+  {
+    "id": 31,
+    "name": "惊涛拍岸",
+    "solution": "RLDURRRURRRDDLDDDDDLLLLLLUUUURUURRURRRDULLDRRDDDDUUUULLLLLDDLDDRURUULURRRLLLDDLDRUUURRURRRDDDDDDRDLLRUUUUUUULLDRURDDDDD",
+    "optimalMoves": 119,
+    "optimalPushes": 29,
+    "par2": 167,
+    "source": "boxoban-hard",
+    "boxobanIndex": 171,
+    "baseline": true
+  },
+  {
+    "id": 32,
+    "name": "云开见日",
+    "solution": "LUURLDDRUUUULURRDRRDDLLRRUULLLDDLDDRUUUDRRRUULLULLDRDDRRRUUULLLRRRDDDDDLURULLRRUUULLLDDDRRRDDDDLUUURUUUULLLDDDRRDRULLLLDDRULURRR",
+    "optimalMoves": 128,
+    "optimalPushes": 29,
+    "par2": 180,
+    "source": "boxoban-hard",
+    "boxobanIndex": 118,
+    "baseline": true
+  },
+  {
+    "id": 33,
+    "name": "金锁连环",
+    "solution": "LUUURRDLULLLUULLDRLDRRRRRDRUUURULDLURULRDDDDLLLLLLDDDRRRRUUDDLLLLUUURRRRRLLLDRULLUURDLLDDDDRRRRUULURDDDLLLLUUURRDRRRRUUURULDDDDLLURDRUUU",
+    "optimalMoves": 136,
+    "optimalPushes": 29,
+    "par2": 191,
+    "source": "boxoban-hard",
+    "boxobanIndex": 1084,
+    "baseline": true
+  },
+  {
+    "id": 34,
+    "name": "暗门重重",
+    "solution": "LLLLUUUUULLDRURDDDDDRRRRDLDLLUDRRUULLRDLLUUUUURULLRDDDDDDLLURDRUUUUDDDLLDDLU",
+    "optimalMoves": 76,
+    "optimalPushes": 30,
+    "par2": 107,
+    "source": "boxoban-hard",
+    "boxobanIndex": 113,
+    "baseline": true
+  },
+  {
+    "id": 35,
+    "name": "九曲回廊",
+    "solution": "DLLRRDDLLLUURULLLLRRRDDDRULUURRDLDLURULLLDLUURULUURDDLDDRRRRRRDDLLDLUURULLLDLUUURDD",
+    "optimalMoves": 83,
+    "optimalPushes": 30,
+    "par2": 117,
+    "source": "boxoban-hard",
+    "boxobanIndex": 505,
+    "baseline": true
+  },
+  {
+    "id": 36,
+    "name": "一线生机",
+    "solution": "LLLLUUURRRRRURDLLLURLDLLURLDLLURDRRURLDLLURDRRRRRUULDRDLLLURLDLLULDURRRDRRRUULDRDLLLURDRU",
+    "optimalMoves": 89,
+    "optimalPushes": 30,
+    "par2": 125,
+    "source": "boxoban-hard",
+    "boxobanIndex": 882,
+    "baseline": true
+  },
+  {
+    "id": 37,
+    "name": "进退维谷",
+    "solution": "RRRRRRURDDDUULLLLDDRULURRLLLLDRRDRURUURRDDDLDDRUUUUULLDRURDULLUURRDULLDDRULDDDLLURDRUUURDDRDD",
+    "optimalMoves": 93,
+    "optimalPushes": 30,
+    "par2": 131,
+    "source": "boxoban-hard",
+    "boxobanIndex": 966,
+    "baseline": true
+  },
+  {
+    "id": 38,
+    "name": "左右逢源",
+    "solution": "LLDLDDRLUURURRDLDDLLUURLDDRRDDRDDRRULDLLUUUULLUURDUURRDLULDRDDDDDLDRRRLLUUUUUULLDDRLUURRDLRDDDDURD",
+    "optimalMoves": 98,
+    "optimalPushes": 30,
+    "par2": 138,
+    "source": "boxoban-hard",
+    "boxobanIndex": 678,
+    "baseline": true
+  },
+  {
+    "id": 39,
+    "name": "运筹帷幄",
+    "solution": "RULLLDLLUURDLDDDDDDRRRRRRRUUUUUULLLLLLULDDDUURRRRRRRDLULLLLLLDDDDUUUURRDLULDDDUUURRRRRRRDDDLUURULLLLRDRRURD",
+    "optimalMoves": 107,
+    "optimalPushes": 30,
+    "par2": 150,
+    "source": "boxoban-hard",
+    "boxobanIndex": 82,
+    "baseline": true
+  },
+  {
+    "id": 40,
+    "name": "拨云见日",
+    "solution": "RDRDLDLLULLRRDRRULLRRUULDURUULDDRDDDLLULRRLLDLLUUUUULUURRDLULDDRDDDDDRRULDLUUUUDDDRRRRDRUUULUURDLDDRDDLLURDRU",
+    "optimalMoves": 109,
+    "optimalPushes": 30,
+    "par2": 153,
+    "source": "boxoban-hard",
+    "boxobanIndex": 18,
+    "baseline": true
+  },
+  {
+    "id": 41,
+    "name": "重门深锁",
+    "solution": "ULULLDDDRRUDLDDRUDDDLURUULULUUURRRDDLDURUULDULLDDDRRDULLUUURRDDUULLDDDRDRDDLDRUUULULUUURRDLULDRRDDLDDRUUURULDDDDDDLUUURDDDRRRURRDLLLLL",
+    "optimalMoves": 134,
+    "optimalPushes": 30,
+    "par2": 188,
+    "source": "boxoban-hard",
+    "boxobanIndex": 784,
+    "baseline": true
+  },
+  {
+    "id": 42,
+    "name": "镜里观花",
+    "solution": "URRRRDLLLLLULDRRRRRRDLLULLLLLDDDDRRRUURURULLLULLDDDRDULUUURRDLULDRDDLDDRLUURUURRRDDLDDDRUUUURULLULLDDDLDDRRLLUURDLDRUUUUURRRDDDDDDLUURUUUULLLDDDDDR",
+    "optimalMoves": 147,
+    "optimalPushes": 30,
+    "par2": 206,
+    "source": "boxoban-hard",
+    "boxobanIndex": 1051,
+    "baseline": true
+  },
+  {
+    "id": 43,
+    "name": "水月镜花",
+    "solution": "LLLDLLUUURRDULLDDDRRRLLLUUURRDDUULLDRLDDRRURRDDDLDRRLUUUULLDLLUUURRDLLDDRRRLLLUURRDRRDULLULLDDRRUULDRRRDDDLDRDRRUUDDLLURDRRUULDURUULDRDDLLLUUUULLDRURDD",
+    "optimalMoves": 151,
+    "optimalPushes": 30,
+    "par2": 212,
+    "source": "boxoban-hard",
+    "boxobanIndex": 281,
+    "baseline": true
+  },
+  {
+    "id": 44,
+    "name": "虚室生白",
+    "solution": "URRRRRRDLLLDLURDDRDDDLLURLDLLURLLUURDLDDRRURLDLLURDRRRRUUDRRUUUULLLDDRRLDDRRUUULDLDDDLLURLDLLURRDRRUUDRRUUULULLDDRRURDULUURDLDDLDDDLLURDRUUDLLLLUULUURRRRDDRR",
+    "optimalMoves": 157,
+    "optimalPushes": 30,
+    "par2": 220,
+    "source": "boxoban-hard",
+    "boxobanIndex": 1090,
+    "baseline": true
+  },
+  {
+    "id": 45,
+    "name": "方寸之间",
+    "solution": "LULDDURDDRDRRUURUUUURULDDDDDLDDLLULLRRDRRRUUUUUDDDLDDLLULLDRRRRURRDLLUURUUURUULDDDDDDLDLRURRDLL",
+    "optimalMoves": 95,
+    "optimalPushes": 31,
+    "par2": 133,
+    "source": "boxoban-hard",
+    "boxobanIndex": 379,
+    "baseline": true
+  },
+  {
+    "id": 46,
+    "name": "咫尺天涯",
+    "solution": "LLRRUULDLLLLRDLDLLURURRRRDLURRRDLULLLLLDDRULURRRRRLLDLURRRDLLRRRULLLLLLDDRULURRRRRLLDLULLDDRULUR",
+    "optimalMoves": 96,
+    "optimalPushes": 31,
+    "par2": 135,
+    "source": "boxoban-hard",
+    "boxobanIndex": 372,
+    "baseline": true
+  },
+  {
+    "id": 47,
+    "name": "斗转星移",
+    "solution": "RRRRRDLLLRDDDLDDDRUUUUUULURLLLDRULLLDRURRDRURDRRULDLLULLLDRURRDRRULLLLRRRDDDDLDDRUUUUDDDDDRRULDLUUU",
+    "optimalMoves": 99,
+    "optimalPushes": 31,
+    "par2": 139,
+    "source": "boxoban-hard",
+    "boxobanIndex": 753,
+    "baseline": true
+  },
+  {
+    "id": 48,
+    "name": "百转千回",
+    "solution": "ULLDLLUDRRULULRDRRRDLLULULULLDRDRRULDLURULDLUUUUDDDRRDRDRDRRULLLULLDRDRRULDLURRRRUULDRDDLLULULRDRDRRUL",
+    "optimalMoves": 102,
+    "optimalPushes": 31,
+    "par2": 143,
+    "source": "boxoban-hard",
+    "boxobanIndex": 182,
+    "baseline": true
+  },
+  {
+    "id": 49,
+    "name": "山重水复",
+    "solution": "LLDRULLLDRDDDDUUUUURRDLULDDUURRRRDLLULLDDDLDDRUUUULURRRDRRULDLLULDRRRULLDLDURURRRRRDLLULLLDLDDDLDDDRRULDLU",
+    "optimalMoves": 106,
+    "optimalPushes": 31,
+    "par2": 149,
+    "source": "boxoban-hard",
+    "boxobanIndex": 1120,
+    "baseline": true
+  },
+  {
+    "id": 50,
+    "name": "悬崖勒马",
+    "solution": "UUUUUURRRDLULLDDDDDDDRRRRRULLDLLLUURDLDRRRULRRRDRRULLLLDRRLLLLLUURDLDRUULUUUUURRDLULDDDDDDRDRRULDLURRRRDLLURRRRDLL",
+    "optimalMoves": 114,
+    "optimalPushes": 31,
+    "par2": 160,
+    "source": "boxoban-hard",
+    "boxobanIndex": 361,
+    "baseline": true
+  },
+  {
+    "id": 51,
+    "name": "背水一战",
+    "solution": "DLDDRDDLLLLUUUUURLDDDDDRRRRUULDLDRUUUURUULDDDDDLDLLUUUUURRLLDDDDDRRURUUURUULDDDDRDDLLLDLUUDRRRRRDRRULLLLLLDLURRRDRUUULDRDDR",
+    "optimalMoves": 123,
+    "optimalPushes": 31,
+    "par2": 173,
+    "source": "boxoban-hard",
+    "boxobanIndex": 352,
+    "baseline": true
+  },
+  {
+    "id": 52,
+    "name": "破釜沉舟",
+    "solution": "DLDDDDLLLLLULUUUURRRRUULDLDLLURLDDDDDRDRRRRRUUUURULULLDLLRRUULDRRRDDDDDDLLLLLULUUUUURRLLDDDDDRDRRRRRUUUUUULLDRURDRDDLDDDLLLLLULUUUUURRDLULDRRRRUULDRRRDDDUUULLDRURDRDDLDURUULDRDDLDURUULDDRDDLLLLRRRRUULD",
+    "optimalMoves": 201,
+    "optimalPushes": 31,
+    "par2": 282,
+    "source": "boxoban-hard",
+    "boxobanIndex": 247,
+    "baseline": true
+  },
+  {
+    "id": 53,
+    "name": "登高望远",
+    "solution": "ULLDDDDDDUUUUUURRDLULDDDDRRULUDDDDDLURUUUULUURDDDDLUURUULLDRURDDDLDRDDLUUDDDLLRRR",
+    "optimalMoves": 81,
+    "optimalPushes": 32,
+    "par2": 114,
+    "source": "boxoban-hard",
+    "boxobanIndex": 905,
+    "baseline": true
+  },
+  {
+    "id": 54,
+    "name": "绝处逢生",
+    "solution": "LULLLDLUUUUDDDRRRRDRUUUULURDDDDLLLLLUURDLDRRRRDRUUULUURDLDDRDLUUURDUUURRDLULDLDDDDLLLDLUU",
+    "optimalMoves": 89,
+    "optimalPushes": 32,
+    "par2": 125,
+    "source": "boxoban-hard",
+    "boxobanIndex": 167,
+    "baseline": true
+  },
+  {
+    "id": 55,
+    "name": "风起云涌",
+    "solution": "URUULUUURRDLULDURRRRRRDDDDDLLULLULLLDRDRRRRRRUUUUULLLLLLDDUURRRRRRDDDDDLLULLULLDRRRDRRUUUURULLLLDLLDDRRDRRDRUUUURULDDDDLLLLLDDRDRUULURRRDRUUU",
+    "optimalMoves": 141,
+    "optimalPushes": 32,
+    "par2": 198,
+    "source": "boxoban-hard",
+    "boxobanIndex": 318,
+    "baseline": true
+  },
+  {
+    "id": 56,
+    "name": "气吞山河",
+    "solution": "UUUDDDLLDLLRRURRRDDLUULLDLLURRRRURUULDDRDLLLRRDDRUUULDLLDLLURRRRUUURUULDDDDRUDDLDDRUU",
+    "optimalMoves": 85,
+    "optimalPushes": 33,
+    "par2": 119,
+    "source": "boxoban-hard",
+    "boxobanIndex": 286,
+    "baseline": true
+  },
+  {
+    "id": 57,
+    "name": "天人合一",
+    "solution": "URUULLLUUUURRRDLULLDDDDLLLRRRRRRDDLLUDRRUULLDLUUUULURRRDLULDDDLDRDRDRRUULLDLUUUULURDDDDRRRDLDLURULDLUU",
+    "optimalMoves": 102,
+    "optimalPushes": 33,
+    "par2": 143,
+    "source": "boxoban-hard",
+    "boxobanIndex": 248,
+    "baseline": true
+  },
+  {
+    "id": 58,
+    "name": "大道至简",
+    "solution": "LDLLUURLDDLLUURRLLDRDRRRUUUUURULDLLUURDRDDDDDDLLLUURRLLDDRRRUUUUURULLLDLLURDRURRDDDDDDLLURDRUUUUURULLLDRR",
+    "optimalMoves": 105,
+    "optimalPushes": 33,
+    "par2": 147,
+    "source": "boxoban-hard",
+    "boxobanIndex": 1009,
+    "baseline": true
+  },
+  {
+    "id": 59,
+    "name": "大巧若拙",
+    "solution": "RURUUUUURRRRRDLULLLLDDDDDLDDRRRRRRULDLLLLLUURDUUUUUURRDLULDDUURRRRDLLULLDDDDDLDDRUUUUUULURRRRLDLULDDDDDLDDRRRRLLLLUURDLDR",
+    "optimalMoves": 121,
+    "optimalPushes": 33,
+    "par2": 170,
+    "source": "boxoban-hard",
+    "boxobanIndex": 925,
+    "baseline": true
+  },
+  {
+    "id": 60,
+    "name": "明心见性",
+    "solution": "LDULLLDRURRDDUULLDRURRDDDDLLLLDLLUURDDURRRRRUULDURUULDDRDDLLLLDLURRRRRUULDRDLLLLDLLURRLLUURDLDDRRURRLLDLLURRDDDLURUULLDRDRU",
+    "optimalMoves": 123,
+    "optimalPushes": 33,
+    "par2": 173,
+    "source": "boxoban-hard",
+    "boxobanIndex": 941,
+    "baseline": true
+  },
+  {
+    "id": 61,
+    "name": "拈花一笑",
+    "solution": "RRDDUULLDRULLLDRURRDDRDDDRDLLURUUULUURDULLLDRURRDDUULLDRDRDDDLDLRURRDLLURUUULUURDDUURRDLULLDDRDDDLDDRULURLDDLLLUURDRDRRUULDURUUULUURDDD",
+    "optimalMoves": 135,
+    "optimalPushes": 33,
+    "par2": 189,
+    "source": "boxoban-hard",
+    "boxobanIndex": 385,
+    "baseline": true
+  },
+  {
+    "id": 62,
+    "name": "行云流水",
+    "solution": "RRDDDDDLULLLLLLDRRURRRRRUULDURUULDURUULDRDDLDURUULDRDDDDLLLLLDLLURRRRRRDRUUULDURUULDURULDDDRDDLLLLLRRRRRUULDRDL",
+    "optimalMoves": 111,
+    "optimalPushes": 35,
+    "par2": 156,
+    "source": "boxoban-hard",
+    "boxobanIndex": 770,
+    "baseline": true
+  },
+  {
+    "id": 63,
+    "name": "返璞归真",
+    "solution": "URRLDURRDRRULDLLRRURRRDLULLDLLURRRRLLLLLLDRURRRRRDLRRULLLLLLLDDDRUULURRRRRLLDLURRRDLLULLLDDRULURRRDRRULRDRRULDLLLLULDRRRULRDRRULL",
+    "optimalMoves": 129,
+    "optimalPushes": 35,
+    "par2": 181,
+    "source": "boxoban-hard",
+    "boxobanIndex": 547,
+    "baseline": true
+  },
+  {
+    "id": 64,
+    "name": "超凡入圣",
+    "solution": "DRDLULDDUURRRRDLLLURRRRRDLLLULLDDLDDUURUULDDUURRRDLLRRRRRDDLURULLLULLDDLLDDRRDLULUURDURUULDDUURRRDLLDLLDDRLUURDDUURUULDDDLDDRLUURD",
+    "optimalMoves": 130,
+    "optimalPushes": 35,
+    "par2": 182,
+    "source": "boxoban-hard",
+    "boxobanIndex": 1034,
+    "baseline": true
+  },
+  {
+    "id": 65,
+    "name": "星汉灿烂",
+    "solution": "UUULLLLLDLLUURDDDUURRRRRRDLRDDLUURULLLLLDLLUURDDURRRDRURRDDLURULLLLLDLULDDDDRRULULURDDDLUURUURRRRRRDDDDDLUUUURUL",
+    "optimalMoves": 112,
+    "optimalPushes": 36,
+    "par2": 157,
+    "source": "boxoban-hard",
+    "boxobanIndex": 177,
+    "baseline": true
+  },
+  {
+    "id": 66,
+    "name": "沧海桑田",
+    "solution": "URRRDRRUULDLDRULLLLDDRULURRRRURRDLLLLLULUURDDLDRRRRLLLDDLUUURDRRRURRDLLLLLDLUDDDDRUUULURRRDRU",
+    "optimalMoves": 93,
+    "optimalPushes": 38,
+    "par2": 131,
+    "source": "boxoban-hard",
+    "boxobanIndex": 787,
+    "baseline": true
+  },
+  {
+    "id": 67,
+    "name": "日月同辉",
+    "solution": "ULLLLLLUUDDRRDRULLLLDDRUURRRRRRDDLURULLLLLLDLUUUUUDDRDULUURDDLDDRRRDRRULLLLDLUUURDLDRRRRDRRURD",
+    "optimalMoves": 94,
+    "optimalPushes": 38,
+    "par2": 132,
+    "source": "boxoban-hard",
+    "boxobanIndex": 197,
+    "baseline": true
+  },
+  {
+    "id": 68,
+    "name": "万象归一",
+    "solution": "UULUURUULLLLLRRRRRDDLURULLLRRDDDDRDDLUUUURDDUUUULLLDLLURLDLLURDRRURRRURDDDLURULLLRRDDDDRUUULDDDDDRUUUU",
+    "optimalMoves": 102,
+    "optimalPushes": 38,
+    "par2": 143,
+    "source": "boxoban-hard",
+    "boxobanIndex": 583,
+    "baseline": true
+  },
+  {
+    "id": 69,
+    "name": "无极而生",
+    "solution": "LURURRDDRRRRUULDDLLLUURDULLLDRRDRRRURDLLLLUURDRRLLLDRURRDDURULLLDRURRDDLDURUULDRDDLDDRDLLLLLLRRRRRUUURUULDDDDRDLUUURDDLDLL",
+    "optimalMoves": 122,
+    "optimalPushes": 38,
+    "par2": 171,
+    "source": "boxoban-hard",
+    "boxobanIndex": 970,
+    "baseline": true
+  },
+  {
+    "id": 70,
+    "name": "太虚之境",
+    "solution": "ULLLLLLDDDDDUUUUURRDLULDDUURRRRDLURRRDLULLLLLDDDLDDRUUUURULRRRDLURRRDLULLLLDDDLDDDDRRULDLURUUUUUURRDLULDDUURRRRDLLULLDDDDDDLURUUUUURRDLULDDDDDLDDRLUURD",
+    "optimalMoves": 151,
+    "optimalPushes": 38,
+    "par2": 212,
+    "source": "boxoban-hard",
+    "boxobanIndex": 534,
+    "baseline": true
+  },
+  {
+    "id": 71,
+    "name": "永恒之门",
+    "solution": "UUUUURDRRRRLLLLLDDRULURRRLLLDDDDRUULUURRRDRRULLLLULDDDRULURRRLLDDDDLDDRUUUULDDUUUURRRDRRULLLLULDDDRULURRRRLLLDDDDLU",
+    "optimalMoves": 115,
+    "optimalPushes": 41,
+    "par2": 161,
+    "source": "boxoban-hard",
+    "boxobanIndex": 331,
+    "baseline": true
+  },
+  {
+    "id": 72,
+    "name": "传说之巅",
+    "solution": "UUURDRRRRDRRUULDURUULDRDDLDULLLLLLDDRULURRRRRLLLLLDDDDRUULUURRRRRDRRULLLLLLULDDDRULURRRRRDRRULRUULDDLLLLLDLURRRRRRRDLRDDLURUULLLLLLDDDDLUU",
+    "optimalMoves": 138,
+    "optimalPushes": 44,
+    "par2": 194,
+    "source": "boxoban-hard",
+    "boxobanIndex": 722,
+    "baseline": true
+  }
+]

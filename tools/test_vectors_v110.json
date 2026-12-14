@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "name": "初识木匣",
+    "solution": "LLULURRR",
+    "optimalMoves": 8,
+    "optimalPushes": 4,
+    "par2": 12
+  },
+  {
+    "id": 2,
+    "name": "双箱入室",
+    "solution": "ULDUURRRDDLDR",
+    "optimalMoves": 13,
+    "optimalPushes": 4,
+    "par2": 19
+  },
+  {
+    "id": 3,
+    "name": "廊下晨风",
+    "solution": "DRDLLLRUULD",
+    "optimalMoves": 11,
+    "optimalPushes": 5,
+    "par2": 16
+  },
+  {
+    "id": 4,
+    "name": "转角相逢",
+    "solution": "LDLDRULLURRR",
+    "optimalMoves": 12,
+    "optimalPushes": 5,
+    "par2": 17
+  },
+  {
+    "id": 5,
+    "name": "并肩归位",
+    "solution": "UULLRDLLRUULD",
+    "optimalMoves": 13,
+    "optimalPushes": 5,
+    "par2": 19
+  },
+  {
+    "id": 6,
+    "name": "小院清欢",
+    "solution": "URURDRDRULLLDR",
+    "optimalMoves": 14,
+    "optimalPushes": 4,
+    "par2": 20
+  },
+  {
+    "id": 7,
+    "name": "檐下微光",
+    "solution": "LLDLLURDDDLUU",
+    "optimalMoves": 13,
+    "optimalPushes": 5,
+    "par2": 19
+  },
+  {
+    "id": 8,
+    "name": "满载而归",
+    "solution": "UUURRDLRRDDLURULULLDRR",
+    "optimalMoves": 22,
+    "optimalPushes": 6,
+    "par2": 31
+  },
+  {
+    "id": 9,
+    "name": "三友相聚",
+    "solution": "DDLUUURULDDLLDLUDDR",
+    "optimalMoves": 19,
+    "optimalPushes": 9,
+    "par2": 27
+  },
+  {
+    "id": 10,
+    "name": "屋脊之下",
+    "solution": "LDLLURRURDLLLULDDDUUULDDD",
+    "optimalMoves": 25,
+    "optimalPushes": 9,
+    "par2": 35
+  },
+  {
+    "id": 11,
+    "name": "厅堂错落",
+    "solution": "RDDRUDRUULRDDRDRUUU",
+    "optimalMoves": 19,
+    "optimalPushes": 10,
+    "par2": 27
+  },
+  {
+    "id": 12,
+    "name": "半掩柴扉",
+    "solution": "LULULURRLDDRRURDDLLLLUU",
+    "optimalMoves": 23,
+    "optimalPushes": 9,
+    "par2": 33
+  },
+  {
+    "id": 13,
+    "name": "错落有致",
+    "solution": "LULLUURRDDDRDLLLUULULDD",
+    "optimalMoves": 23,
+    "optimalPushes": 11,
+    "par2": 33
+  },
+  {
+    "id": 14,
+    "name": "回环往复",
+    "solution": "RDDDLLURUDRDRRRDLULUULULRR",
+    "optimalMoves": 26,
+    "optimalPushes": 8,
+    "par2": 37
+  },
+  {
+    "id": 15,
+    "name": "庭院深深",
+    "solution": "LUULUURRRDDDULLDDRRUUUURRDLULDDDULLULURRRR",
+    "optimalMoves": 42,
+    "optimalPushes": 11,
+    "par2": 59
+  },
+  {
+    "id": 16,
+    "name": "窄巷寻踪",
+    "solution": "RRUUULLLLDRLDDRRLUURULRRRDLLLULDD",
+    "optimalMoves": 33,
+    "optimalPushes": 13,
+    "par2": 47
+  },
+  {
+    "id": 17,
+    "name": "四方来客",
+    "solution": "LUUUULDLDRDLRRDLLLULDUUURDDD",
+    "optimalMoves": 28,
+    "optimalPushes": 13,
+    "par2": 40
+  },
+  {
+    "id": 18,
+    "name": "石阶错落",
+    "solution": "ULUULLULDDRRRDRRUULLLRRURULLLLDDD",
+    "optimalMoves": 33,
+    "optimalPushes": 14,
+    "par2": 47
+  },
+  {
+    "id": 19,
+    "name": "幽谷回廊",
+    "solution": "RUUULLLLLRRDRDRURDUULLLLULLDD",
+    "optimalMoves": 29,
+    "optimalPushes": 14,
+    "par2": 41
+  },
+  {
+    "id": 20,
+    "name": "满仓待发",
+    "solution": "DRLDDDRRURDLLUURRRLLLURRLLLURRRR",
+    "optimalMoves": 32,
+    "optimalPushes": 17,
+    "par2": 45
+  },
+  {
+    "id": 21,
+    "name": "峰回路转",
+    "solution": "RRURULLRRDDDDRUUUDDDRRULLLDLUUURULRRR",
+    "optimalMoves": 37,
+    "optimalPushes": 15,
+    "par2": 52
+  },
+  {
+    "id": 22,
+    "name": "迷径寻光",
+    "solution": "DLLLUULUUURRDRRULLLRRDDDRLUURDDDRRULDDLLLLRRRUUUU",
+    "optimalMoves": 49,
+    "optimalPushes": 15,
+    "par2": 69
+  },
+  {
+    "id": 23,
+    "name": "层楼叠影",
+    "solution": "DLDLLLDLLUUUUURRDRRRURDDULLDDLDLLRRURRDLLLDLLUUU",
+    "optimalMoves": 48,
+    "optimalPushes": 16,
+    "par2": 68
+  },
+  {
+    "id": 24,
+    "name": "万籁归仓",
+    "solution": "LLLLLDDRDRUDRRULUDLDLUUUULURRRLLDDRRDLDLUUULUR",
+    "optimalMoves": 46,
+    "optimalPushes": 19,
+    "par2": 65
+  }
+]

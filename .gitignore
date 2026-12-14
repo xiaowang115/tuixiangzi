@@ -1,0 +1,34 @@
+# 本地工具、模拟器、构建和测试产物
+/.buildtools/
+/avd/
+/emulator-home/
+/localappdata/
+/temp/
+/wheels/
+/fonts/
+/build/
+/dist/
+/shots/
+/custom_test/
+*.log
+/screen_*.png
+/v110_*.png
+/v120_*.png
+/final*.png
+/old*.png
+/retry_*.png
+/current_state.png
+/ui_*.xml
+
+# 签名密钥，切勿上传
+/signing/
+*.jks
+*.keystore
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.gradle/
+local.properties
+.DS_Store
+Thumbs.db

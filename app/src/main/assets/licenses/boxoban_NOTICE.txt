@@ -1,0 +1,6 @@
+Boxoban levels - selected hard subset
+Source: https://github.com/google-deepmind/boxoban-levels
+Dataset citation: Arthur Guez et al., "An investigation of Model-free planning: boxoban levels", 2018.
+License: Apache License, Version 2.0 (see boxoban_LICENSE.txt).
+Game pack: 48 levels selected from the 'hard' split, layouts unchanged. Reference solutions and
+minimum push counts were re-computed locally for difficulty ordering and star goals.

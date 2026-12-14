@@ -1,0 +1,154 @@
+[
+  {
+    "rows": [
+      "#########",
+      "#    #  #",
+      "#   ### #",
+      "#  $  $ #",
+      "#  #.$  #",
+      "#   .@. #",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 7,
+    "boxes": 3,
+    "min_pushes": 16,
+    "min_moves": 32,
+    "solution": "RULULLULDDLDRRRRURRULLLLULDDLDRR",
+    "floor": 30,
+    "walls": 4,
+    "push_states": 2015,
+    "move_states": 30970,
+    "spec": [
+      9,
+      7,
+      3,
+      7,
+      3
+    ],
+    "id": 0,
+    "seed": 37
+  },
+  {
+    "rows": [
+      "#########",
+      "#..    .#",
+      "#  $  # #",
+      "#@     ##",
+      "# #  $$ #",
+      "# #     #",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 7,
+    "boxes": 3,
+    "min_pushes": 15,
+    "min_moves": 37,
+    "solution": "RRURULLRRDDDDRUUUDDDRRULLLDLUUURULRRR",
+    "floor": 31,
+    "walls": 3,
+    "push_states": 2306,
+    "move_states": 58059,
+    "spec": [
+      9,
+      7,
+      3,
+      7,
+      3
+    ],
+    "id": 1,
+    "seed": 37
+  },
+  {
+    "rows": [
+      "#########",
+      "#  . . ##",
+      "#  ###  #",
+      "#    .@##",
+      "#   $####",
+      "# $ $ ###",
+      "#  $  .##",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 8,
+    "boxes": 4,
+    "min_pushes": 19,
+    "min_moves": 46,
+    "solution": "LLLLLDDRDRUDRRULUDLDLUUUULURRRLLDDRRDLDLUUULUR",
+    "floor": 31,
+    "walls": 6,
+    "push_states": 1792,
+    "move_states": 41738,
+    "spec": [
+      9,
+      8,
+      3,
+      8,
+      4
+    ],
+    "id": 2,
+    "seed": 37
+  },
+  {
+    "rows": [
+      "########",
+      "#.     #",
+      "#   #$ #",
+      "#  $ $ #",
+      "#    # #",
+      "#..#   #",
+      "#   #@ #",
+      "########"
+    ],
+    "cols": 8,
+    "lines": 8,
+    "boxes": 3,
+    "min_pushes": 14,
+    "min_moves": 33,
+    "solution": "ULUULLULDDRRRDRRUULLLRRURULLLLDDD",
+    "floor": 32,
+    "walls": 4,
+    "push_states": 2258,
+    "move_states": 43304,
+    "spec": [
+      8,
+      8,
+      3,
+      7,
+      3
+    ],
+    "id": 3,
+    "seed": 37
+  },
+  {
+    "rows": [
+      "#########",
+      "#   #  ##",
+      "# .  $  #",
+      "#  # $  #",
+      "#. ## $ #",
+      "#    #@.#",
+      "#########"
+    ],
+    "cols": 9,
+    "lines": 7,
+    "boxes": 3,
+    "min_pushes": 14,
+    "min_moves": 29,
+    "solution": "RUUULLLLLRRDRDRURDUULLLLULLDD",
+    "floor": 29,
+    "walls": 7,
+    "push_states": 931,
+    "move_states": 6853,
+    "spec": [
+      9,
+      7,
+      3,
+      7,
+      3
+    ],
+    "id": 4,
+    "seed": 37
+  }
+]
